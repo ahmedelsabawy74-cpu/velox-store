@@ -92,7 +92,7 @@ const AppShell = () => {
 export default function App() {
   return (
     <MotionConfig reducedMotion="user">
-      <BrowserRouter basename="/velox-store">
+      <BrowserRouter>
         <ToastProvider>
           <WishlistProvider>
             <CartProvider>
