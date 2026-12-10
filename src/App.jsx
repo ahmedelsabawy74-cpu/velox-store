@@ -1,15 +1,19 @@
+
 import React, { useEffect, useState } from 'react';
 import { MotionConfig } from 'motion/react';
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
+
 import { AccountModal } from './components/AccountModal/AccountModal';
 import { AnnouncementBar } from './components/AnnouncementBar/AnnouncementBar';
 import { Footer } from './components/Footer/Footer';
 import { Navbar } from './components/Navbar/Navbar';
 import { SearchModal } from './components/SearchModal/SearchModal';
 import { ToastContainer } from './components/common/ToastContainer';
+
 import { CartProvider } from './context/CartContext';
 import { ToastProvider } from './context/ToastContext';
 import { WishlistProvider } from './context/WishlistContext';
+
 import { Cart } from './pages/Cart/Cart';
 import { Checkout } from './pages/Checkout/Checkout';
 import { Collections } from './pages/Collections/Collections';
@@ -21,11 +25,14 @@ import { ProductDetails } from './pages/ProductDetails/ProductDetails';
 import { Wishlist } from './pages/Wishlist/Wishlist';
 import { Women } from './pages/Women/Women';
 
+// Scroll to top when changing pages
 const ScrollToTop = () => {
   const { pathname } = useLocation();
+
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'auto' });
   }, [pathname]);
+
   return null;
 };
 
@@ -34,9 +41,17 @@ const AppShell = () => {
   const [accountOpen, setAccountOpen] = useState(false);
 
   return (
-    <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
+    <div
+      style={{
+        minHeight: '100vh',
+        display: 'flex',
+        flexDirection: 'column',
+      }}
+    >
       <ScrollToTop />
+
       <AnnouncementBar />
+
       <Navbar
         onOpenSearch={() => setSearchOpen(true)}
         onOpenAccount={() => setAccountOpen(true)}
@@ -59,8 +74,16 @@ const AppShell = () => {
 
       <Footer />
 
-      <SearchModal open={searchOpen} onClose={() => setSearchOpen(false)} />
-      <AccountModal open={accountOpen} onClose={() => setAccountOpen(false)} />
+      <SearchModal
+        open={searchOpen}
+        onClose={() => setSearchOpen(false)}
+      />
+
+      <AccountModal
+        open={accountOpen}
+        onClose={() => setAccountOpen(false)}
+      />
+
       <ToastContainer />
     </div>
   );
@@ -69,7 +92,7 @@ const AppShell = () => {
 export default function App() {
   return (
     <MotionConfig reducedMotion="user">
-      <BrowserRouter>
+      <BrowserRouter basename="/velox-store">
         <ToastProvider>
           <WishlistProvider>
             <CartProvider>
