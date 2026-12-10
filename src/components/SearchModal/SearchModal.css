@@ -1,0 +1,112 @@
+.search-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1120;
+  background-color: var(--color-backdrop);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 4.5rem 1.25rem 1.5rem;
+}
+
+.search-modal-panel {
+  width: min(760px, 100%);
+  max-height: 82vh;
+  background-color: var(--color-offwhite);
+  border: 1px solid var(--color-border-strong);
+  box-shadow: var(--shadow-modal);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.search-modal-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--color-border);
+  background-color: var(--color-surface-elevated);
+}
+
+.search-modal-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 1rem;
+  color: var(--color-charcoal);
+  outline: none;
+}
+
+.search-modal-close {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: var(--color-charcoal);
+  cursor: pointer;
+}
+
+.search-modal-results {
+  padding: 1.25rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.search-result-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.625rem;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface-elevated);
+  transition: border-color var(--transition-fast);
+}
+
+.search-result-row:hover {
+  border-color: var(--color-charcoal);
+}
+
+.search-result-thumb {
+  width: 58px;
+  height: 74px;
+  flex-shrink: 0;
+}
+
+.search-result-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.search-result-title {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--color-charcoal);
+}
+
+.search-result-meta {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-charcoal-muted);
+  margin-top: 0.15rem;
+}
+
+.search-result-price {
+  font-weight: 600;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.search-empty {
+  padding: 2.5rem 1rem;
+  text-align: center;
+  color: var(--color-charcoal-muted);
+  font-size: 0.9375rem;
+}

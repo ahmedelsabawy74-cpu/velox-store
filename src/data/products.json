@@ -1,0 +1,84 @@
+[
+  {
+    "id": 1,
+    "name": "Premium Black Tracksuit",
+    "description": "A premium black tracksuit crafted from soft Milton fabric, offering exceptional comfort, warmth, and a clean, stylish look for everyday wear",
+    "price": 1500,
+    "oldPrice": 1800,
+    "category": "men",
+    "subcategory": "Suits",
+    "images": [
+      "/src/assets/images/men/black-suit-for-men.jpg",
+      "/src/assets/images/men/black-suit-for-men2.jpg"
+    ],
+    "sizes": ["M", "L", "XL" , "XXL"],
+    "colors": ["Black"],
+    "stock": 18,
+    "isNew": true,
+    "isFeatured": true,
+    "isActive": true,
+    "fabricCare": "100% Long-Staple Egyptian Cotton · Cold delicate wash",
+    "sku": "SA-MN-101"
+  },
+  {
+    "id": 2,
+    "name": "Premium Black Tracksuit",
+    "description": "A premium black tracksuit crafted from soft Milton fabric, offering exceptional comfort, warmth, and a clean, stylish look for everyday wear.",
+    "price": 1500,
+    "category": "women",
+    "subcategory": "Suit",
+    "images": [
+      "/src/assets/images/women/women-black-suit.jpg",
+      "/src/assets/images/women/women-black-suit2.jpg"
+    ],
+    "sizes": ["M", "L" , "XL" , "XXL"],
+    "colors": ["Black"],
+    "stock": 9,
+    "isNew": false,
+    "isFeatured": true,
+    "isActive": true,
+    "fabricCare": "85% Virgin Wool, 15% Cashmere · Dry clean only",
+    "sku": "SA-WM-204"
+  },
+  {
+    "id": 3,
+    "name": "Premium Off-white Tracksuit",
+    "description": "A premium Offwhite tracksuit crafted from soft Milton fabric, offering exceptional comfort, warmth, and a clean, stylish look for everyday wear.",
+    "price": 1500,
+    "category": "women",
+    "subcategory": "Suit",
+    "images": [
+      "/src/assets/images/women/women-offwhite-suit.png",
+      "/src/assets/images/women/women-offwhite-suit2.png"
+    ],
+    "sizes": ["M", "L" , "XL" , "XXL"],
+    "colors": ["Off-White"],
+    "stock": 12,
+    "isNew": false,
+    "isFeatured": true,
+    "isActive": true,
+    "fabricCare": "100% Mulberry Silk · Specialist dry clean",
+    "sku": "SA-WM-209"
+  },
+
+  {
+    "id": 5,
+    "name": "Premium Off-white Tracksuit",
+    "description": "A premium Offwhite tracksuit crafted from soft Milton fabric, offering exceptional comfort, warmth, and a clean, stylish look for everyday wear",
+    "price": 1500,
+    "category": "men",
+    "subcategory": "Suits",
+    "images": [
+      "/src/assets/images/men/offwhite-suit-for-men.jpg",
+      "/src/assets/images/men/offwhite-suit-for-men2.jpg"
+    ],
+    "sizes": ["M", "L", "XL", "XXL"],
+    "colors": ["Off-White"],
+    "stock": 11,
+    "isNew": false,
+    "isFeatured": true,
+    "isActive": true,
+    "fabricCare": "100% Merino Wool · Cupro lining · Dry clean only",
+    "sku": "SA-MN-108"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "Sera Atelier",
+  "description": "Sera Atelier — Luxury minimal fashion house offering tailored menswear, womenswear, and childrenswear crafted in refined natural fabrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

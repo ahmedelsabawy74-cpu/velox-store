@@ -1,0 +1,369 @@
+
+/* ==============================
+   HERO SECTION
+============================== */
+
+.hero-section {
+  position: relative;
+  min-height: clamp(560px, 76vh, 780px);
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+
+  background-color: var(--color-burgundy-deep);
+  color: var(--color-beige-elevated);
+
+  isolation: isolate;
+}
+
+/* ==============================
+   SLIDE IMAGE
+============================== */
+
+.hero-slide-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  will-change: transform, opacity;
+  pointer-events: none;
+}
+
+.hero-media {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  will-change: transform;
+}
+
+.hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ==============================
+   IMAGE OVERLAY
+============================== */
+
+.hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+
+  background: linear-gradient(
+    to top,
+    rgba(68, 25, 37, 0.86) 0%,
+    rgba(68, 25, 37, 0.44) 30%,
+    rgba(46, 104, 99, 0.18) 70%
+  );
+}
+
+/* ==============================
+   HERO CONTENT
+============================== */
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+
+  padding-top: 4rem;
+  padding-bottom: 4.75rem;
+}
+
+.hero-text-block {
+  max-width: 600px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 1.125rem;
+}
+
+/* Kicker */
+
+.hero-kicker {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+
+  color: var(--color-turquoise-light);
+}
+
+/* Title */
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 4.6vw, 4.25rem);
+  font-weight: 500;
+  line-height: 1.06;
+
+  color: var(--color-beige-elevated);
+}
+
+/* Subtitle */
+
+.hero-subtitle {
+  max-width: 48ch;
+
+  font-size: 1rem;
+  line-height: 1.65;
+
+  color: rgba(250, 246, 239, 0.9);
+}
+
+/* ==============================
+   HERO BUTTONS
+============================== */
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+
+  margin-top: 0.5rem;
+}
+
+.hero-btn-primary,
+.hero-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+
+  padding: 0.9rem 1.85rem;
+
+  font-size: 0.875rem;
+  white-space: nowrap;
+
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.hero-btn-primary {
+  background-color: var(--color-turquoise);
+  color: var(--color-beige-elevated);
+
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.hero-btn-primary:hover {
+  background-color: var(--color-turquoise-dark);
+  transform: translateY(-3px);
+}
+
+.hero-btn-primary svg {
+  transition: transform 0.3s ease;
+}
+
+.hero-btn-primary:hover svg {
+  transform: translateX(4px);
+}
+
+/* .hero-btn-secondary {
+  background-color: rgba(243, 236, 225, 0.14);
+  color: var(--color-beige-elevated);
+
+  border: 1px solid rgba(250, 246, 239, 0.6);
+
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.hero-btn-secondary:hover {
+  border-color: var(--color-beige-elevated);
+  background-color: rgba(114, 47, 66, 0.55);
+
+  transform: translateY(-3px);
+} */
+
+/* ==============================
+   SLIDER CONTROLS
+============================== */
+
+.hero-controls-bar {
+  position: relative;
+  z-index: 3;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+
+  margin-top: 2.25rem;
+}
+
+.hero-dots {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.hero-dot-btn {
+  width: 34px;
+  height: 4px;
+
+  padding: 0;
+  border: none;
+
+  background-color: rgba(250, 246, 239, 0.35);
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.35s ease,
+    width 0.35s ease;
+}
+
+.hero-dot-btn--active {
+  width: 54px;
+  background-color: var(--color-turquoise-light);
+}
+
+/* Progress Bar */
+
+.hero-progress {
+  flex: 1;
+  max-width: 180px;
+  height: 2px;
+
+  overflow: hidden;
+  background-color: rgba(250, 246, 239, 0.25);
+}
+
+.hero-progress-bar {
+  height: 100%;
+  background-color: var(--color-turquoise-light);
+}
+
+/* Arrows */
+
+.hero-arrows {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.hero-arrow-btn {
+  width: 42px;
+  height: 42px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: rgba(243, 236, 225, 0.16);
+  border: 1px solid rgba(250, 246, 239, 0.45);
+
+  color: var(--color-beige-elevated);
+  cursor: pointer;
+
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.hero-arrow-btn:hover {
+  background-color: var(--color-turquoise);
+  border-color: var(--color-turquoise);
+  transform: translateY(-2px);
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 620px;
+  }
+
+  .hero-scrim {
+    background: linear-gradient(
+      to top,
+      rgba(68, 25, 37, 0.9) 0%,
+      rgba(68, 25, 37, 0.58) 46%,
+      rgba(46, 104, 99, 0.12) 100%
+    );
+  }
+
+  .hero-content {
+    padding-bottom: 2.25rem;
+  }
+
+  .hero-text-block {
+    max-width: 100%;
+    gap: 1rem;
+  }
+
+  .hero-title {
+    font-size: clamp(2.3rem, 9vw, 3.5rem);
+  }
+
+  .hero-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .hero-controls-bar {
+    margin-top: 1.75rem;
+  }
+
+  .hero-progress {
+    max-width: 100px;
+  }
+
+  .hero-arrow-btn {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+  .hero-section {
+    min-height: 600px;
+  }
+
+  .hero-content {
+    padding-bottom: 2rem;
+  }
+
+  .hero-actions {
+    gap: 0.65rem;
+  }
+
+  .hero-btn-primary,
+  .hero-btn-secondary {
+    padding: 0.8rem 1rem;
+    font-size: 0.8rem;
+  }
+
+  .hero-controls-bar {
+    gap: 0.75rem;
+  }
+
+  .hero-progress {
+    max-width: 65px;
+  }
+}
+
+/* Reduced Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-btn-primary,
+  .hero-btn-secondary,
+  .hero-arrow-btn,
+  .hero-dot-btn {
+    transition: none;
+  }
+}

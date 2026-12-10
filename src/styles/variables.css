@@ -1,0 +1,48 @@
+:root {
+  /* Main Brand Palette: Turquoise, Burgundy & Warm Beige (No stark black or stark white) */
+  --color-turquoise: #4C9690;
+  --color-turquoise-dark: #2E6863;
+  --color-turquoise-light: #76B8B2;
+  --color-burgundy: #722F42;
+  --color-burgundy-dark: #56202F;
+  --color-burgundy-deep: #441925;
+  --color-olive: #606B45;
+  --color-olive-dark: #4B5535;
+
+  /* Warm Beige Surfaces */
+  --color-beige: #F3ECE1;
+  --color-beige-surface: #EAE0D0;
+  --color-beige-elevated: #FAF6EF;
+  --color-offwhite: #FAF6EF;
+  --color-surface: #EAE0D0;
+  --color-surface-elevated: #FAF6EF;
+
+  /* Warm Umber Ink (replaces black while preserving WCAG AA contrast) */
+  --color-ink: #3B292D;
+  --color-ink-muted: #695559;
+  --color-charcoal: #722F42;
+  --color-charcoal-muted: #695559;
+
+  /* Borders & Scrims */
+  --color-border: rgba(114, 47, 66, 0.14);
+  --color-border-strong: rgba(114, 47, 66, 0.28);
+  --color-backdrop: rgba(68, 25, 37, 0.52);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1320px;
+  --container-padding: 1.5rem;
+  --header-height: 72px;
+
+  /* Motion */
+  --ease-luxury: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 180ms var(--ease-luxury);
+  --transition-medium: 380ms var(--ease-luxury);
+
+  /* Shadows (warm burgundy-tinted, never black) */
+  --shadow-subtle: 0 6px 24px rgba(114, 47, 66, 0.08);
+  --shadow-modal: 0 24px 60px rgba(68, 25, 37, 0.2);
+}

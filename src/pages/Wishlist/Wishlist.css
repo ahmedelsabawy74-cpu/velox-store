@@ -1,0 +1,32 @@
+.wishlist-page {
+  padding: 3.5rem 0 5.5rem;
+}
+
+.wishlist-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: 2.5rem;
+}
+
+.wishlist-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
+}
+
+.wishlist-clear-btn {
+  padding: 0.5rem 1rem;
+  background: transparent;
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-charcoal);
+  font-size: 0.8125rem;
+  cursor: pointer;
+}
+
+.wishlist-clear-btn:hover {
+  background-color: var(--color-surface);
+}

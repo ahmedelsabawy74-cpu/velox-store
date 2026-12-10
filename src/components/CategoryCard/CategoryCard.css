@@ -1,0 +1,74 @@
+.category-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background-color: var(--color-beige-surface);
+  aspect-ratio: 3 / 4;
+}
+
+.category-card-media {
+  position: absolute;
+  inset: 0;
+}
+
+.category-card:hover .safe-image-img {
+  transform: scale(1.04);
+}
+
+.category-card-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(68, 25, 37, 0.78) 0%,
+    rgba(68, 25, 37, 0.14) 48%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+.category-card-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 1.75rem;
+  color: var(--color-beige-elevated);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.category-card-title {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 500;
+  color: var(--color-beige-elevated);
+}
+
+.category-card-subtitle {
+  font-size: 0.8125rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(250, 246, 239, 0.88);
+  margin-top: 0.25rem;
+}
+
+.category-card-arrow {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(250, 246, 239, 0.55);
+  color: var(--color-beige-elevated);
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.category-card:hover .category-card-arrow {
+  background-color: var(--color-turquoise);
+  border-color: var(--color-turquoise);
+  color: var(--color-beige-elevated);
+}

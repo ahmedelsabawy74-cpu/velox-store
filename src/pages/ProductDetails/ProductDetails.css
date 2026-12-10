@@ -1,0 +1,325 @@
+.pdp-section {
+  padding: 2.5rem 0 5rem;
+}
+
+.pdp-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8125rem;
+  color: var(--color-charcoal-muted);
+  margin-bottom: 2rem;
+}
+
+.pdp-breadcrumb a:hover {
+  color: var(--color-charcoal);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.pdp-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 3.5rem;
+  align-items: start;
+}
+
+.pdp-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.pdp-main-image {
+  aspect-ratio: 3 / 4;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+.pdp-thumbnails {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.pdp-thumb-btn {
+  width: 84px;
+  aspect-ratio: 3 / 4;
+  padding: 0;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  cursor: pointer;
+  overflow: hidden;
+  opacity: 0.72;
+  transition: opacity var(--transition-fast), border-color var(--transition-fast);
+}
+
+.pdp-thumb-btn--active,
+.pdp-thumb-btn:hover {
+  opacity: 1;
+  border-color: var(--color-charcoal);
+}
+
+.pdp-info {
+  position: sticky;
+  top: calc(var(--header-height) + 1.5rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.pdp-kicker {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-turquoise-dark);
+}
+
+.pdp-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
+  color: var(--color-ink);
+  line-height: 1.1;
+}
+
+.pdp-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.pdp-price {
+  font-size: 1.375rem;
+  font-weight: 600;
+  color: var(--color-burgundy);
+}
+
+.pdp-old-price {
+  font-size: 1rem;
+  color: var(--color-charcoal-muted);
+  text-decoration: line-through;
+}
+
+.pdp-discount-note {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-turquoise-dark);
+}
+
+.pdp-description {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--color-charcoal-muted);
+}
+
+.pdp-stock-line {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--color-turquoise-dark);
+}
+
+.pdp-stock-line--out {
+  color: var(--color-burgundy);
+}
+
+.pdp-option-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.pdp-option-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-ink);
+}
+
+.pdp-size-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.pdp-size-btn {
+  min-width: 52px;
+  height: 44px;
+  padding: 0 1rem;
+  background-color: var(--color-surface-elevated);
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-ink);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.pdp-size-btn:hover {
+  border-color: var(--color-burgundy);
+}
+
+.pdp-size-btn--active {
+  background-color: var(--color-burgundy);
+  border-color: var(--color-burgundy);
+  color: var(--color-beige-elevated);
+}
+
+.pdp-size-error {
+  font-size: 0.8125rem;
+  color: var(--color-burgundy);
+  font-weight: 500;
+}
+
+.pdp-color-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.pdp-color-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: 40px;
+  padding: 0 0.875rem;
+  background-color: var(--color-surface-elevated);
+  border: 1px solid var(--color-border-strong);
+  font-size: 0.875rem;
+  color: var(--color-ink);
+  cursor: pointer;
+}
+
+.pdp-color-btn--active {
+  border-color: var(--color-turquoise-dark);
+  box-shadow: inset 0 0 0 1px var(--color-turquoise-dark);
+}
+
+.pdp-color-dot {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border-strong);
+}
+
+.pdp-purchase-row {
+  display: flex;
+  gap: 0.75rem;
+  align-items: stretch;
+  margin-top: 0.5rem;
+}
+
+.pdp-qty-stepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-surface-elevated);
+  height: 48px;
+}
+
+.pdp-qty-btn {
+  width: 40px;
+  height: 100%;
+  border: none;
+  background: transparent;
+  color: var(--color-ink);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pdp-qty-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.pdp-qty-value {
+  min-width: 34px;
+  text-align: center;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.pdp-add-btn {
+  flex: 1;
+  height: 48px;
+  padding: 0 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: var(--color-burgundy);
+  color: var(--color-beige-elevated);
+  border: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.pdp-add-btn:hover:not(:disabled) {
+  background-color: var(--color-turquoise-dark);
+}
+
+.pdp-add-btn:disabled {
+  background-color: var(--color-charcoal-muted);
+  cursor: not-allowed;
+}
+
+.pdp-wishlist-btn {
+  width: 48px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-surface-elevated);
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-charcoal);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.pdp-wishlist-btn--active {
+  color: var(--color-burgundy);
+  border-color: var(--color-burgundy);
+}
+
+.pdp-details-meta {
+  margin-top: 0.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--color-charcoal-muted);
+}
+
+.pdp-related {
+  margin-top: 5rem;
+  padding-top: 3.5rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.pdp-related-title {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 900px) {
+  .pdp-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .pdp-info {
+    position: static;
+  }
+}

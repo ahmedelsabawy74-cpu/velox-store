@@ -1,0 +1,195 @@
+.product-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-beige-elevated);
+  border: 1px solid var(--color-border);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.product-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-subtle);
+}
+
+.product-card-media-box {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background-color: var(--color-beige-surface);
+}
+
+.product-card-image-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.product-card:hover .safe-image-img {
+  transform: scale(1.04);
+}
+
+.product-card-tag {
+  position: absolute;
+  top: 0.875rem;
+  left: 0.875rem;
+  z-index: 2;
+  padding: 0.25rem 0.625rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background-color: var(--color-burgundy);
+  color: var(--color-beige-elevated);
+}
+
+.product-card-tag--new {
+  background-color: var(--color-turquoise-dark);
+}
+
+.product-card-wishlist-btn {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 2;
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(250, 246, 239, 0.94);
+  border: 1px solid var(--color-border);
+  color: var(--color-ink);
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.product-card-wishlist-btn:hover {
+  background-color: var(--color-beige-elevated);
+  color: var(--color-burgundy);
+}
+
+.product-card-wishlist-btn--active {
+  color: var(--color-burgundy);
+}
+
+.product-card-quick-actions {
+  position: absolute;
+  left: 0.75rem;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity var(--transition-fast), transform var(--transition-fast);
+}
+
+.product-card:hover .product-card-quick-actions,
+.product-card:focus-within .product-card-quick-actions {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.product-card-add-btn {
+  height: 40px;
+  padding: 0 0.875rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  background-color: var(--color-burgundy);
+  color: var(--color-beige-elevated);
+  border: none;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color var(--transition-fast);
+}
+
+.product-card-add-btn:hover:not(:disabled) {
+  background-color: var(--color-turquoise-dark);
+}
+
+.product-card-add-btn:disabled {
+  background-color: var(--color-ink-muted);
+  cursor: not-allowed;
+}
+
+.product-card-quickview-btn {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(250, 246, 239, 0.96);
+  color: var(--color-ink);
+  border: 1px solid var(--color-border-strong);
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.product-card-quickview-btn:hover {
+  background-color: var(--color-turquoise-dark);
+  border-color: var(--color-turquoise-dark);
+  color: var(--color-beige-elevated);
+}
+
+.product-card-body {
+  padding: 1.125rem 1.25rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  flex: 1;
+}
+
+.product-card-meta {
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-turquoise-dark);
+  font-weight: 600;
+}
+
+.product-card-title {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--color-ink);
+}
+
+.product-card-title a:hover {
+  color: var(--color-burgundy);
+}
+
+.product-card-price-row {
+  margin-top: auto;
+  padding-top: 0.375rem;
+  display: flex;
+  align-items: baseline;
+  gap: 0.625rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.product-card-price {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--color-burgundy);
+}
+
+.product-card-old-price {
+  font-size: 0.8125rem;
+  color: var(--color-ink-muted);
+  text-decoration: line-through;
+}
+
+@media (hover: none) {
+  .product-card-quick-actions {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

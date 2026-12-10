@@ -1,0 +1,67 @@
+
+.newsletter-section {
+  padding: 3.5rem 0;
+  background-color: var(--color-beige);
+}
+
+.newsletter-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  text-align: center;
+}
+
+.newsletter-logo {
+  font-family: var(--font-display);
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  color: var(--color-burgundy);
+}
+
+.newsletter-tagline {
+  margin-top: -0.5rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.45em;
+  color: var(--color-ink-muted);
+}
+
+.newsletter-social-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1.2rem;
+}
+
+.newsletter-social-links a {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-border-strong);
+  border-radius: 50%;
+  color: var(--color-burgundy);
+  transition: all var(--transition-fast);
+}
+
+.newsletter-social-links a:hover {
+  background-color: var(--color-burgundy);
+  border-color: var(--color-burgundy);
+  color: var(--color-beige-elevated);
+  transform: translateY(-4px);
+}
+
+@media (max-width: 560px) {
+  .newsletter-section {
+    padding: 2.5rem 0;
+  }
+
+  .newsletter-logo {
+    font-size: 2.3rem;
+  }
+}
