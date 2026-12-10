@@ -1,5 +1,7 @@
-import React, { useState } from 'react';
+
+import React, { useEffect, useState } from 'react';
 import { Shirt } from 'lucide-react';
+import { resolveImageSrc } from '../../utils/imageResolver';
 import './SafeImage.css';
 
 export const SafeImage = ({
@@ -11,16 +13,24 @@ export const SafeImage = ({
 }) => {
   const [hasError, setHasError] = useState(false);
 
+  // Resolve the correct image URL
+  const imageSrc = resolveImageSrc(src);
+
+  // Reset image error when the source changes
+  useEffect(() => {
+    setHasError(false);
+  }, [imageSrc]);
+
   return (
     <div className={`safe-image-wrapper ${className}`}>
-      {!src || hasError ? (
+      {!imageSrc || hasError ? (
         <div className="safe-image-fallback" role="img" aria-label={alt}>
           <Shirt size={24} strokeWidth={1.25} aria-hidden="true" />
           <span className="safe-image-fallback-title">{alt}</span>
         </div>
       ) : (
         <img
-          src={src}
+          src={imageSrc}
           alt={alt}
           loading={loading}
           referrerPolicy="no-referrer"
