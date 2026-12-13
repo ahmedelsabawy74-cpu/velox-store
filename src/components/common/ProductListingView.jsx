@@ -1,5 +1,6 @@
 
 import React, { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 
 import { useProducts } from '../../hooks/useProducts';
 import { ProductGrid } from '../ProductGrid/ProductGrid';
@@ -24,6 +25,8 @@ export const ProductListingView = ({
   );
 
   const [quickViewProduct, setQuickViewProduct] = useState(null);
+
+  const navigate = useNavigate();
 
   return (
     <div>
@@ -71,8 +74,8 @@ export const ProductListingView = ({
               variant="empty"
               title="No Products Available"
               description="There are currently no products in this collection."
-              actionLabel="Refresh"
-              onAction={refetch}
+              actionLabel="Explore Collection"
+              onAction={() => navigate('/collections')}
             />
           ) : (
             <ProductGrid

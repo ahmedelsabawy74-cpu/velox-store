@@ -156,7 +156,7 @@ export const Navbar = ({ onOpenSearch, onOpenAccount }) => {
               </nav>
             </div>
             <div className="mobile-nav-footer">
-              <span>Complimentary shipping over EGP 2,000</span>
+              <span>Complimentary shipping over EGP 3,000</span>
               <span>Cash on Delivery nationwide</span>
             </div>
           </div>

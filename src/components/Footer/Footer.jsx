@@ -21,7 +21,7 @@ export const Footer = () => {
               V E L O X
             </Link>
             <p className="footer-brand-desc">
-              A contemporary luxury clothing house crafting minimalist garments in natural fibers, anchored in turquoise, burgundy, and warm beige.
+              Premium men's and women's tracksuits, crafted with quality Milton fabric, designed for comfort, and defined by effortless style.
             </p>
 
           <div className="footer-socials" aria-label="Social channels">
@@ -106,7 +106,7 @@ export const Footer = () => {
           <div>
             <h3 className="footer-col-title">Shipping &amp; Payment</h3>
             <div className="footer-service-note">
-              <p>Complimentary delivery across Egypt on all orders over EGP 3,000. Standard delivery EGP 95.</p>
+              <p>Complimentary delivery across Egypt on all orders over EGP 3,000. Standard delivery EGP 80.</p>
               <p>14-day unworn garment exchange with original atelier tags.</p>
               <span className="footer-payment-badge">Cash on Delivery (COD)</span>
             </div>

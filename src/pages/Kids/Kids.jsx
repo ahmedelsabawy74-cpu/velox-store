@@ -6,7 +6,7 @@ export const Kids = () => {
     <ProductListingView
       kicker="Department · Childrenswear"
       title="Kids' Collection"
-      description="Soft organic cotton knitwear and stonewashed Belgian linen essentials designed for natural comfort and movement."
+      description="Discover premium kids's suits crafted from high-quality fabrics, refined colors, and timeless designs."
       fixedCategory="kids"
     />
   );

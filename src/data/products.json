@@ -16,7 +16,7 @@
     "isNew": true,
     "isFeatured": true,
     "isActive": true,
-    "fabricCare": "100% Long-Staple Egyptian Cotton · Cold delicate wash",
+    "fabricCare": "100% Premium Milton Fabric · Soft Feel · High-Quality Finish",
     "sku": "SA-MN-101"
   },
   {
@@ -36,7 +36,7 @@
     "isNew": false,
     "isFeatured": true,
     "isActive": true,
-    "fabricCare": "85% Virgin Wool, 15% Cashmere · Dry clean only",
+    "fabricCare": "100% Premium Milton Fabric · Soft Feel · High-Quality Finish",
     "sku": "SA-WM-204"
   },
   {
@@ -55,8 +55,7 @@
     "stock": 12,
     "isNew": false,
     "isFeatured": true,
-    "isActive": true,
-    "fabricCare": "100% Mulberry Silk · Specialist dry clean",
+    "fabricCare": "100% Premium Milton Fabric · Soft Feel · High-Quality Finish",
     "sku": "SA-WM-209"
   },
 
@@ -77,7 +76,7 @@
     "isNew": false,
     "isFeatured": true,
     "isActive": true,
-    "fabricCare": "100% Merino Wool · Cupro lining · Dry clean only",
+    "fabricCare": "100% Premium Milton Fabric · Soft Feel · High-Quality Finish",
     "sku": "SA-MN-108"
   }
 ]

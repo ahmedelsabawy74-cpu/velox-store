@@ -12,54 +12,7 @@ import { filterAndSortProducts, getDiscountPercentage } from './catalogLogic';
 import { formatPriceEGP } from './formatters';
 import { validateCheckoutForm, validateEmail } from './validation';
 
-const sampleProducts = [
-  {
-    id: 1,
-    name: 'Olive Overshirt',
-    description: 'Egyptian cotton shirt.',
-    price: 1500,
-    oldPrice: 2000,
-    category: 'men',
-    subcategory: 'shirts',
-    images: ['/img/1.jpg'],
-    sizes: ['S', 'M', 'L'],
-    colors: ['Olive', 'Charcoal'],
-    stock: 3,
-    isNew: true,
-    isFeatured: true,
-    isActive: true,
-  },
-  {
-    id: 2,
-    name: 'Burgundy Coat',
-    description: 'Cashmere overcoat.',
-    price: 5000,
-    category: 'women',
-    subcategory: 'coats',
-    images: ['/img/2.jpg'],
-    sizes: ['S', 'M'],
-    colors: ['Burgundy'],
-    stock: 10,
-    isNew: false,
-    isFeatured: true,
-    isActive: true,
-  },
-  {
-    id: 3,
-    name: 'Archived Scarf',
-    description: 'Inactive product.',
-    price: 500,
-    category: 'women',
-    subcategory: 'accessories',
-    images: ['/img/3.jpg'],
-    sizes: ['One Size'],
-    colors: ['Turquoise'],
-    stock: 5,
-    isNew: false,
-    isFeatured: false,
-    isActive: false,
-  },
-];
+
 
 test('filterAndSortProducts excludes inactive items and filters by category, size, color, price, search', () => {
   const activeOnly = filterAndSortProducts(sampleProducts);
@@ -95,9 +48,9 @@ test('filterAndSortProducts excludes inactive items and filters by category, siz
 });
 
 test('getDiscountPercentage computes accurate integer discount', () => {
-  assert.equal(getDiscountPercentage(1500, 2000), 25);
-  assert.equal(getDiscountPercentage(2000, 2000), null);
-  assert.equal(getDiscountPercentage(2000), null);
+  assert.equal(getDiscountPercentage(1500, 3000), 25);
+  assert.equal(getDiscountPercentage(3000, 3000), null);
+  assert.equal(getDiscountPercentage(3000), null);
 });
 
 test('cartLogic enforces stock caps across variants and computes shipping threshold', () => {
